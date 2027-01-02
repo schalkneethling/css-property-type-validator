@@ -20,7 +20,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
-    "vite-plus": "^1.6.0",
+    "vite-plus": "^1.12.0",
     "vitest": "^5.1.0"
   },
   "engines": {
